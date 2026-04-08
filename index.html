@@ -1,0 +1,479 @@
+﻿<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>B3 Código de Conduta</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <div class="app-shell">
+        <aside class="sidebar">
+            <div class="brand">
+                <span class="brand-text">B3: Código de Conduta</span>
+                <div class="sidebar-progress">
+                    <div class="course-progress-track">
+                        <div class="course-progress-fill" id="courseProgressFill"></div>
+                    </div>
+                    <div class="course-progress-label">
+                        <span id="progressValue">0%</span>
+                        <span class="progress-caption">concluído</span>
+                    </div>
+                </div>
+            </div>
+            <nav class="sidebar-menu" id="sidebarMenu">
+                <div class="submenu">
+                    <button class="submenu-toggle menu-section-label expanded" type="button">ABERTURA</button>
+                    <div class="submenu-items">
+                        <button class="menu-item active" data-page="1">
+                            <span class="menu-item-text menu-item-label">Orientações de Navegação</span>
+                            <span class="menu-item-circle" aria-hidden="true" style="--progress: 0;"></span>
+                        </button>
+                        <button class="menu-item locked" data-page="2">
+                            <span class="menu-item-text menu-item-label">Boas-vindas</span>
+                            <span class="menu-item-circle" aria-hidden="true" style="--progress: 0;"></span>
+                        </button>
+                    </div>
+                </div>
+                <div class="submenu">
+                    <button class="submenu-toggle menu-section-label expanded" type="button">CONTEÚDO</button>
+                    <div class="submenu-items">
+                        <button class="menu-item locked" data-page="3">
+                            <span class="menu-item-text menu-item-label">1. Código de Conduta e Ética</span>
+                            <span class="menu-item-circle" aria-hidden="true" style="--progress: 0;"></span>
+                        </button>
+                        <button class="menu-item locked" data-page="4">
+                            <span class="menu-item-text menu-item-label">2. Alô Compliance</span>
+                            <span class="menu-item-circle" aria-hidden="true" style="--progress: 0;"></span>
+                        </button>
+                        <button class="menu-item locked" data-page="5">
+                            <span class="menu-item-text menu-item-label">3. Atividades Pessoais Paralelas</span>
+                            <span class="menu-item-circle" aria-hidden="true" style="--progress: 0;"></span>
+                        </button>
+                    </div>
+                </div>
+                <div class="submenu">
+                    <button class="submenu-toggle menu-section-label expanded" type="button">ENCERRAMENTO</button>
+                    <div class="submenu-items">
+                        <button class="menu-item locked" data-page="6">
+                            <span class="menu-item-text menu-item-label">Informações Complementares</span>
+                            <span class="menu-item-circle" aria-hidden="true" style="--progress: 0;"></span>
+                        </button>
+                        <button class="menu-item locked" data-page="7">
+                            <span class="menu-item-text menu-item-label">Conclusão</span>
+                            <span class="menu-item-circle" aria-hidden="true" style="--progress: 0;"></span>
+                        </button>
+                    </div>
+                </div>
+            </nav>
+        </aside>
+        <main class="main-content">
+            <div class="main-scroll-progress-track" aria-hidden="true">
+                <div class="main-scroll-progress-fill" id="mainScrollProgressFill"></div>
+            </div>
+            <button class="menu-toggle" id="menuToggle" aria-label="Abrir ou fechar menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <section class="page page-cover active" data-page="0">
+                <div class="cover-layout">
+                    <div class="cover-top">
+                        <div class="cover-image"></div>
+                        <div class="cover-title-block">
+                            <h1 class="capa-title">B3: Lorem Ipsu Dol Consectiv</h1>
+                            <button class="cover-cta" id="startCourse">Iniciar o curso</button>
+                        </div>
+                    </div>
+                    <div class="cover-bottom">
+                        <div class="cover-menu-grid">
+                            <img src="./assets/capa/logo.png" alt="logo b3" class="cover-logo">
+                            <div class="cover-menu-section">
+                                <h3 class="menu-section-label">ABERTURA</h3>
+                                <hr class="submenu-separator">
+                                <button class="menu-item" data-page="1">
+                                    <span class="overview-list-item__icon">☰</span>
+                                    <span class="menu-item-text menu-item-label">Orientações de Navegação</span>
+                                    <span class="menu-item-circle" aria-hidden="true" style="--progress: 0;"></span>
+                                </button>
+                                <button class="menu-item locked" data-page="2"
+                                    title="Começe pelas Orientações de Navegação">
+                                    <span class="overview-list-item__icon">☰</span>
+                                    <span class="menu-item-text menu-item-label">Boas-vindas</span>
+                                    <span class="menu-item-circle" aria-hidden="true" style="--progress: 0;"></span>
+                                </button>
+                            </div>
+                            <div class="cover-menu-section">
+                                <h3 class="menu-section-label">CONTEÚDO</h3>
+                                <hr class="submenu-separator">
+                                <button class="menu-item locked" data-page="3"
+                                    title="Começe pelas Orientações de Navegação">
+                                    <span class="overview-list-item__icon">☰</span>
+                                    <span class="menu-item-text menu-item-label">1. Código de Conduta e Ética</span>
+                                    <span class="menu-item-circle" aria-hidden="true" style="--progress: 0;"></span>
+                                </button>
+                                <button class="menu-item locked" data-page="4"
+                                    title="Começe pelas Orientações de Navegação">
+                                    <span class="overview-list-item__icon">☰</span>
+                                    <span class="menu-item-text menu-item-label">2. Alô Compliance</span>
+                                    <span class="menu-item-circle" aria-hidden="true" style="--progress: 0;"></span>
+                                </button>
+                                <button class="menu-item locked" data-page="5"
+                                    title="Começe pelas Orientações de Navegação">
+                                    <span class="overview-list-item__icon">☰</span>
+                                    <span class="menu-item-text menu-item-label">3. Atividades Pessoais Paralelas</span>
+                                    <span class="menu-item-circle" aria-hidden="true" style="--progress: 0;"></span>
+                                </button>
+                            </div>
+                            <div class="cover-menu-section">
+                                <h3 class="menu-section-label">ENCERRAMENTO</h3>
+                                <hr class="submenu-separator">
+                                <button class="menu-item locked" data-page="6"
+                                    title="Começe pelas Orientações de Navegação">
+                                    <span class="overview-list-item__icon">☰</span>
+                                    <span class="menu-item-text menu-item-label">Informações Complementares</span>
+                                    <span class="menu-item-circle" aria-hidden="true" style="--progress: 0;"></span>
+                                </button>
+                                <button class="menu-item locked" data-page="7"
+                                    title="Começe pelas Orientações de Navegação">
+                                    <span class="overview-list-item__icon">☰</span>
+                                    <span class="menu-item-text menu-item-label">Conclusão</span>
+                                    <span class="menu-item-circle" aria-hidden="true" style="--progress: 0;"></span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="page" data-page="1">
+                <div class="page-panel">
+                    <div class="page-header">
+                        <span class="page-label title laranja-title">Orientações de Navegação</span>
+                        <h2>Confira as instruções de navegação do curso, para a sua melhor experiência:</h2>
+                    </div>
+                    <div class="page-body">
+                        <div class="orientation-grid">
+                            <article class="orientation-card">
+                                <span class="orientation-icon" aria-hidden="true">
+                                    <svg viewBox="0 0 24 24" role="img">
+                                        <rect x="8" y="2" width="8" height="20" rx="1"></rect>
+                                        <line x1="8" y1="9" x2="16" y2="9"></line>
+                                        <line x1="8" y1="15" x2="16" y2="15"></line>
+                                        <polyline points="12,4 10,6 14,6 12,4"></polyline>
+                                        <polyline points="12,20 10,18 14,18 12,20"></polyline>
+                                    </svg>
+                                </span>
+                                <h3>Barra de rolagem</h3>
+                                <p>Navegue nos conteúdos, por meio da barra de rolagem, e observe as orientações de cada interação.</p>
+                            </article>
+                            <article class="orientation-card">
+                                <span class="orientation-icon" aria-hidden="true">
+                                    <svg viewBox="0 0 24 24" role="img">
+                                        <circle cx="10" cy="10" r="6"></circle>
+                                        <line x1="14.5" y1="14.5" x2="21" y2="21"></line>
+                                    </svg>
+                                </span>
+                                <h3>Zoom</h3>
+                                <p>Para melhor visualização, dê o zoom utilizando as configurações do seu navegador.</p>
+                            </article>
+                            <article class="orientation-card">
+                                <span class="orientation-icon" aria-hidden="true">
+                                    <svg viewBox="0 0 24 24" role="img">
+                                        <path d="M3 9c5-5 13-5 18 0"></path>
+                                        <path d="M6 13c3.5-3.5 8.5-3.5 12 0"></path>
+                                        <path d="M9.5 17c1.7-1.7 3.3-1.7 5 0"></path>
+                                        <circle cx="12" cy="20" r="1"></circle>
+                                    </svg>
+                                </span>
+                                <h3>Conexão estável</h3>
+                                <p>Certifique-se de que o seu dispositivo esteja conectado à internet.</p>
+                            </article>
+                            <article class="orientation-card">
+                                <span class="orientation-icon" aria-hidden="true">
+                                    <svg viewBox="0 0 24 24" role="img">
+                                        <path d="M4 20h16"></path>
+                                        <path d="M8 20V4l9 1v15z"></path>
+                                        <circle cx="14" cy="12" r="0.8"></circle>
+                                    </svg>
+                                </span>
+                                <h3>Sair e voltar</h3>
+                                <p>Durante o curso, você poderá sair e voltar sempre que quiser.</p>
+                            </article>
+                            <article class="orientation-card">
+                                <span class="orientation-icon" aria-hidden="true">
+                                    <svg viewBox="0 0 24 24" role="img">
+                                        <circle cx="12" cy="12" r="10"></circle>
+                                        <polygon points="10,8 17,12 10,16"></polygon>
+                                    </svg>
+                                </span>
+                                <h3>Vídeos</h3>
+                                <p>Você poderá pausar, avançar e retroceder. Também ajustar a velocidade, optar por tela cheia e controlar o volume.</p>
+                            </article>
+                            <article class="orientation-card">
+                                <span class="orientation-icon" aria-hidden="true">
+                                    <svg viewBox="0 0 24 24" role="img">
+                                        <circle cx="12" cy="5" r="2"></circle>
+                                        <path d="M12 8v5l4 2"></path>
+                                        <path d="M12 13l-2 7"></path>
+                                        <path d="M10 10l-3 2"></path>
+                                    </svg>
+                                </span>
+                                <h3>Acessibilidade</h3>
+                                <p>Este curso é totalmente acessível, compatível com leitores de tela e permite ajustar o zoom para uma visualização mais confortável, garantindo uma navegação intuitiva e inclusiva.</p>
+                            </article>
+                        </div>
+                    </div>
+                    <div class="page-actions">
+                        <button class="action-button orientation-next-button" data-next="2">AVANÇAR</button>
+                    </div>
+                </div>
+            </section>
+            <section class="page" data-page="2">
+                <div class="page-panel">
+                    <div class="page-header">
+                        <span class="page-label title">Boas-vindas</span>
+                        <h2>Seja bem-vindo ao curso</h2>
+                    </div>
+                    <div class="page-body">
+                        <p class="anim-on-view top-to-bottom">Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                            Vestibulum euismod, nisi vel consectetur euismod, nisl nunc consectetur nisi, euismod
+                            aliquam nisl nunc euismod nisi.</p>
+                        <div class="welcome-feature anim-on-view left-to-right">
+                            <div class="welcome-feature__text">
+                                <h3>Uma jornada simples e objetiva</h3>
+                                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer bibendum varius
+                                    nibh, vitae efficitur mauris feugiat ac. Donec facilisis sem vitae erat porttitor
+                                    vehicula.</p>
+                                <p>Curabitur at eros non justo tincidunt dapibus. Sed commodo, sapien sed volutpat
+                                    ullamcorper, nisi justo lacinia nibh, vitae blandit leo justo nec purus.</p>
+                            </div>
+                            <div class="welcome-feature__image">
+                                <img src="assets/woman.png" alt="Ilustração de boas-vindas">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="page-actions">
+                        <button class="action-button" data-next="3">Próxima página</button>
+                    </div>
+                </div>
+            </section>
+            <section class="page" data-page="3">
+                <div class="page-panel">
+                    <div class="page-header">
+                        <span class="page-label title">1. Código de Conduta e Ética</span>
+                        <h2>Código de Conduta e Ética</h2>
+                    </div>
+                    <div class="page-body">
+                        <img src="assets/etica_e_integridade.svg" alt="Código de Conduta"
+                            class="page-hero-image">
+
+                        <div class="content-section">
+                            <h3>Introdução</h3>
+                            <p>Para iniciar a nossa jornada, confira o vídeo de Introdução com a Diretor de Riscos.</p>
+                            <p class="content-credit">Componentes: Alexandre Moraes Vargas Nascimento</p>
+                        </div>
+
+                        <div class="video-section">
+                            <div id="videoContainer1"></div>
+                        </div>
+
+                        <div class="quiz-section">
+                            <div id="quizContainer1"></div>
+                        </div>
+
+                        <div class="transcription-section">
+                            <h4>Transcrição do vídeo:</h4>
+                            <div class="transcription-text">
+                                <p>Logo da B3, vídeo Introdução. Apresenta Meagane Haynes Varguez Nascimento, Diretor de
+                                    Riscos Corporativos, comenta a ideia estimula de forma que a empresa, desde o seu
+                                    criação, uma nossa última palestra.</p>
+                                <p>Com 03 segmentos do vídeo, então uma cartela de texto com a seguinte modelo "O Termo
+                                    de Corporatismo comercial e nossa decisão da forma de comprometimento as participado
+                                    e empresa sua região e uma especifica. Outro destinado para informação posterior
+                                    sobre a Código de Conduta. Fica bom detalhado."</p>
+                                <p>No final do vídeo, entra uma cartela com a orientação de e-mail
+                                    contato@empresa.com.br para dúvidas.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="page-actions">
+                        <button class="action-button" data-next="4">Próxima página</button>
+                    </div>
+                </div>
+            </section>
+            <section class="page" data-page="4">
+                <div class="page-panel">
+                    <div class="page-header">
+                        <span class="page-label title">2. Alô Compliance</span>
+                        <h2>Alô Compliance</h2>
+                    </div>
+                    <div class="page-body">
+                        <div id="page4ContentContainer" class="generic-content">
+                            <section class="content-block title-block">
+                                <h3>Alô Compliance: pontos-chave</h3>
+                                <p class="title-subtitle">Entenda como aplicar o Código de Conduta com clareza e responsabilidade.</p>
+                            </section>
+                            <section class="content-block text-block">
+                                <p>O cumprimento do Código de Conduta cria um ambiente de trabalho seguro, transparente e ético. Cada colaborador atua na construção de uma cultura de integridade.</p>
+                                <p>Ao identificar riscos ou dúvidas, procure os canais oficiais de Compliance e não hesite em esclarecer situações que possam comprometer conduta ou reputação.</p>
+                            </section>
+                            <section class="content-block practice-quiz-section">
+                                <h3>Vamos praticar!</h3>
+                                <div id="quizContainer2"></div>
+                            </section>
+                            <section class="content-block flashcards-block">
+                                <h4>Perguntas rápidas</h4>
+                                <div class="flashcard-grid">
+                                    <article class="flashcard">
+                                        <div class="flashcard-inner">
+                                            <div class="flashcard-face flashcard-front flashcard-front--image-only">
+                                                <img src="assets/cultivando_um_ambiente.svg" alt="Canal de Compliance"
+                                                    class="flashcard-front-image">
+                                                <span class="flashcard-hint">Click to flip ↻</span>
+                                            </div>
+                                            <div class="flashcard-face flashcard-back">
+                                                <p>Use o canal sempre que houver dúvida ou risco de conduta inadequada.</p>
+                                                <span class="flashcard-hint">Click to flip ↻</span>
+                                            </div>
+                                        </div>
+                                    </article>
+                                    <article class="flashcard">
+                                        <div class="flashcard-inner">
+                                            <div class="flashcard-face flashcard-front">
+                                                <img src="assets/etica_e_integridade.svg" alt="Solicitação Imprópria"
+                                                    class="flashcard-front-image">
+                                                <h5 class="flashcard-subtitle">Solicitação Imprópria</h5>
+                                                <p class="flashcard-text">Como reagir a pedidos inadequados?</p>
+                                                <span class="flashcard-hint">Click to flip ↻</span>
+                                            </div>
+                                            <div class="flashcard-face flashcard-back">
+                                                <p>Não ceda à pressão: registre o caso e peça orientação imediata.</p>
+                                                <span class="flashcard-hint">Click to flip ↻</span>
+                                            </div>
+                                        </div>
+                                    </article>
+                                    <article class="flashcard">
+                                        <div class="flashcard-inner">
+                                            <div class="flashcard-face flashcard-front flashcard-front--title-only">
+                                                <h5 class="flashcard-subtitle">Integridade</h5>
+                                                <span class="flashcard-hint">Click to flip ↻</span>
+                                            </div>
+                                            <div class="flashcard-face flashcard-back">
+                                                <p>Aja com ética no dia a dia e siga as diretrizes do Código.</p>
+                                                <span class="flashcard-hint">Click to flip ↻</span>
+                                            </div>
+                                        </div>
+                                    </article>
+                                </div>
+                            </section>
+                            <section class="content-block rise-carousel-block">
+                                <h4>Resumo prático</h4>
+                                <div class="rise-carousel" aria-label="Carrossel de resumo">
+                                    <div class="rise-track">
+                                        <article class="rise-slide active">
+                                            <img src="assets/portanto_e_importante.svg"
+                                                alt="Conheça as regras do Código de Conduta" class="rise-slide-image">
+                                            <h5>1. Conheça as regras</h5>
+                                            <p>Leia o Código de Conduta e entenda as diretrizes para tomar decisões com
+                                                segurança.</p>
+                                        </article>
+                                        <article class="rise-slide">
+                                            <img src="assets/por_isso_e_essencial.svg"
+                                                alt="Observe o ambiente de trabalho" class="rise-slide-image">
+                                            <h5>2. Observe o ambiente</h5>
+                                            <p>Fique atento a situações de risco e possíveis conflitos de interesse no dia
+                                                a dia.</p>
+                                        </article>
+                                        <article class="rise-slide">
+                                            <img src="assets/promovendo_a_transparencia.svg"
+                                                alt="Use os canais de Compliance" class="rise-slide-image">
+                                            <h5>3. Reporte corretamente</h5>
+                                            <p>Use os canais oficiais de Compliance para registrar dúvidas, orientações e
+                                                incidentes.</p>
+                                        </article>
+                                    </div>
+                                    <div class="rise-nav" aria-label="Controles do carrossel">
+                                        <button type="button" class="rise-arrow prev"
+                                            aria-label="Slide anterior">‹</button>
+                                        <button type="button" class="rise-arrow next"
+                                            aria-label="Próximo slide">›</button>
+                                    </div>
+                                    <div class="rise-dots" aria-label="Indicadores do carrossel">
+                                        <button type="button" class="rise-dot active" aria-label="Ir para slide 1"></button>
+                                        <button type="button" class="rise-dot" aria-label="Ir para slide 2"></button>
+                                        <button type="button" class="rise-dot" aria-label="Ir para slide 3"></button>
+                                    </div>
+                                </div>
+                            </section>
+                        </div>
+                    </div>
+                    <div class="page-actions">
+                        <button class="action-button" data-next="5">Próxima página</button>
+                    </div>
+                </div>
+            </section>
+            <section class="page" data-page="5">
+                <div class="page-panel">
+                    <div class="page-header">
+                        <span class="page-label title">3. Atividades Pessoais Paralelas</span>
+                        <h2>Atividades Pessoais</h2>
+                    </div>
+                    <div class="page-body">
+                        <p>Praesent nec nunc sed urna commodo aliquet. Cras libero tellus, sodales quis purus vel,
+                            auctor consectetur sapien. Pellentesque habitant morbi tristique senectus et netus et
+                            malesuada fames ac turpis egestas.</p>
+                        <p>Vivamus porttitor enim vitae nibh suscipit, a vulputate turpis eleifend. Fusce eget
+                            vestibulum nibh. Integer laoreet dictum orci, non vehicula orci faucibus sit amet.</p>
+                    </div>
+                    <div class="page-actions">
+                        <button class="action-button" data-next="6">Próxima página</button>
+                    </div>
+                </div>
+            </section>
+            <section class="page" data-page="6">
+                <div class="page-panel">
+                    <div class="page-header">
+                        <span class="page-label title">Informações Complementares</span>
+                        <h2>Informações Complementares</h2>
+                    </div>
+                    <div class="page-body">
+                        <p>Etiam molestie sapien dui, in venenatis turpis dictum et. Sed sit amet augue id augue varius
+                            efficitur. Sed pulvinar lorem sit amet vehicula varius. Nulla porttitor tempus turpis, et
+                            gravida ex euismod vitae.</p>
+                        <p>Praesent non dolor in purus sagittis efficitur. Pellentesque suscipit ac dolor sit amet
+                            ultrices. Sed a lobortis mi, nec tempus lacus.</p>
+                    </div>
+                    <div class="page-actions">
+                        <button class="action-button" data-next="7">Próxima página</button>
+                    </div>
+                </div>
+            </section>
+            <section class="page" data-page="7">
+                <div class="page-panel">
+                    <div class="page-header">
+                        <span class="page-label title">Conclusão</span>
+                        <h2>Conclusão</h2>
+                    </div>
+                    <div class="page-body">
+                        <p>Obrigado por acompanhar este curso. Certifique-se de que todo o conteúdo foi revisado e que o
+                            progresso aparece completo no LMS. Você pode voltar ao menu e revisar qualquer seção se
+                            desejar.</p>
+                        <p>O objetivo aqui é garantir que o SCORM registre corretamente o progresso enquanto você navega
+                            entre os itens e avança por cada seção.</p>
+                    </div>
+                    <div class="page-actions">
+                        <button class="action-button" id="endCourseButton" type="button">Encerrar e voltar ao menu</button>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+    <script src="js/libs/SCORM_API_wrapper.js"></script>
+    <script src="js/componentes.js"></script>
+    <script src="js/script.js"></script>
+</body>
+
+</html>
